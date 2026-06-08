@@ -1,0 +1,43 @@
+#ifndef APP_DEMO_CONFIG_H_
+#define APP_DEMO_CONFIG_H_
+
+#define APP_DEMO_IDLE       0
+#define APP_DEMO_I2C        1
+#define APP_DEMO_SPI        2
+#define APP_DEMO_UART       3
+#define APP_DEMO_GPIO       4
+#define APP_DEMO_TIMER      5
+#define APP_DEMO_PWM        6
+#define APP_DEMO_BUTTON_GPIO 7
+#define APP_DEMO_TSI_TOUCH  8
+#define APP_DEMO_RGB_LED    9
+#define APP_DEMO_RGB_PWM_LED 10
+#define APP_DEMO_I3C_P3T1755 11
+#define APP_DEMO_I2C_P3T1755 12
+#define APP_DEMO_FLEXSPI_W25Q64 13
+#define APP_DEMO_UART_COMMAND 14
+
+/*
+ * Select exactly one demo here, then rebuild.
+ *
+ * Examples:
+ *   #define APP_DEMO_SELECT APP_DEMO_I2C
+ *   #define APP_DEMO_SELECT APP_DEMO_SPI
+ *   #define APP_DEMO_SELECT APP_DEMO_UART
+ *   #define APP_DEMO_SELECT APP_DEMO_GPIO
+ *   #define APP_DEMO_SELECT APP_DEMO_TIMER
+ *   #define APP_DEMO_SELECT APP_DEMO_PWM
+ *   #define APP_DEMO_SELECT APP_DEMO_BUTTON_GPIO
+ *   #define APP_DEMO_SELECT APP_DEMO_TSI_TOUCH
+ *   #define APP_DEMO_SELECT APP_DEMO_RGB_LED
+ *   #define APP_DEMO_SELECT APP_DEMO_RGB_PWM_LED
+ *   #define APP_DEMO_SELECT APP_DEMO_I3C_P3T1755
+ *   #define APP_DEMO_SELECT APP_DEMO_I2C_P3T1755
+ *   #define APP_DEMO_SELECT APP_DEMO_FLEXSPI_W25Q64
+ *   #define APP_DEMO_SELECT APP_DEMO_UART_COMMAND
+ */
+#ifndef APP_DEMO_SELECT
+#define APP_DEMO_SELECT APP_DEMO_UART_COMMAND
+#endif
+
+#endif /* APP_DEMO_CONFIG_H_ */

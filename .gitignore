@@ -1,0 +1,49 @@
+# Build output
+debug/
+release/
+build/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# CMake generated files
+*.cmake.user
+*.ninja
+.ninja_*
+
+# IDE and editor
+.vscode/
+.idea/
+.settings/
+.cproject
+.project
+*.launch
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+JLinkLog.txt
+
+# Embedded build artifacts
+*.o
+*.obj
+*.d
+*.a
+*.lib
+*.elf
+*.axf
+*.bin
+*.hex
+*.map
+*.lst
+*.srec
+*.sym
+*.su
